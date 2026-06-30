@@ -2,7 +2,7 @@
 
 A full-stack AI system that predicts vehicle failures, answers maintenance questions, and generates cost reports through a 5-agent orchestration pipeline. Combines an **XGBoost** failure-prediction model, a **retrieval-augmented generation (RAG)** system over maintenance manuals, and a **FastAPI** backend — all served through a live dashboard.
 
-**Live demo:** [add your Railway URL here]
+**Live demo:** [https://myfleetai-production.up.railway.app/]
 
 ---
 
