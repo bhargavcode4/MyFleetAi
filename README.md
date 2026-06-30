@@ -1,38 +1,44 @@
 # FleetMind AI — Multi-Agent Fleet Maintenance Platform
 
-> **HARMAN Agentic AI Internship Project** | Built for ₹8 LPA+ engineering roles
+A full-stack AI system that predicts vehicle failures, answers maintenance questions, and generates cost reports through a 5-agent orchestration pipeline. Combines an **XGBoost** failure-prediction model, a **retrieval-augmented generation (RAG)** system over maintenance manuals, and a **FastAPI** backend — all served through a live dashboard.
 
-A production-grade multi-agent AI system that combines **LangGraph orchestration**, **RAG pipelines**, **predictive ML**, and a **real-time dashboard** to manage enterprise vehicle fleets.
+**Live demo:** [add your Railway URL here]
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
-┌─────────────────────────────────────────────────────────────┐
-│                    FleetMind AI Stack                        │
-├─────────────┬──────────────┬──────────────┬────────────────┤
-│  React UI   │  FastAPI     │  LangGraph   │   ChromaDB     │
-│  Dashboard  │  REST API    │  Agents      │   Vector DB    │
-├─────────────┼──────────────┼──────────────┼────────────────┤
-│  XGBoost    │  Redis       │  MySQL       │   AWS / Docker │
-│  ML Model   │  Celery      │  Database    │   Kubernetes   │
-└─────────────┴──────────────┴──────────────┴────────────────┘
+┌──────────────────────────────────────────────────────┐
+│                  FleetMind AI Stack                   │
+├──────────────┬──────────────────┬─────────────────────┤
+│  HTML/JS UI  │  FastAPI         │  5-Agent             │
+│  Dashboard   │  REST API        │  Orchestration        │
+├──────────────┼──────────────────┼─────────────────────┤
+│  XGBoost +   │  TF-IDF RAG      │  Docker /             │
+│  RandomForest│  Retrieval       │  Railway Deploy        │
+└──────────────┴──────────────────┴─────────────────────┘
 ```
 
-## 🤖 Multi-Agent Pipeline
+No external database, vector store, or message queue is required — the app runs as a single self-contained service with all data and models bundled in the repo (CSV telemetry data, pre-trained `.pkl` model files, and JSON-based maintenance manuals).
 
-| Agent | Role | Technology |
-|-------|------|-----------|
-| **FleetAgent** | Analyzes vehicle telemetry, computes health scores, triggers alerts | LangGraph node |
-| **MaintenanceAgent** | Integrates ML predictions → work orders | XGBoost + LangGraph |
-| **CostAgent** | Calculates TCO, cost per km, budget status | Custom tools |
-| **RAGAgent** | Retrieves from vehicle manuals + SOPs | ChromaDB + MiniLM |
-| **ReportAgent** | Synthesizes all outputs into structured reports | LangGraph aggregator |
+## Multi-Agent Pipeline
 
-## 🧠 ML Predictive Maintenance
+5 agents run sequentially, each reading from and writing to a shared state object, coordinated by a custom `FleetMindOrchestrator` (a hand-built orchestration pattern inspired by LangGraph's `StateGraph`, implemented without the LangGraph dependency).
 
-Trained on 500 synthetic vehicle telemetry records with 9 features:
+| Agent | Role |
+|-------|------|
+| **FleetAgent** | Analyzes raw vehicle telemetry (engine temp, vibration, battery, oil pressure) and computes a health score (0–100) with active alerts |
+| **MaintenanceAgent** | Converts the ML failure prediction into a maintenance schedule, priority level, and work order |
+| **CostAgent** | Calculates total cost of ownership (TCO) — fuel, insurance, driver, and maintenance costs — and estimated savings from preventive maintenance |
+| **RAGAgent** | Retrieves relevant maintenance manual content and generates a grounded answer to a user's query |
+| **ReportAgent** | Synthesizes all four agents' outputs into one executive report with pipeline performance metrics (latency, token usage, tool call count) |
+
+Pipeline: `FleetAgent → MaintenanceAgent → CostAgent → RAGAgent → ReportAgent`
+
+## ML Predictive Maintenance
+
+Trained on 500 synthetic vehicle telemetry records with 9 features (age, mileage, engine temp, vibration, battery health, RPM, oil pressure, tire pressure, coolant level).
 
 | Model | Accuracy | ROC-AUC | F1 |
 |-------|----------|---------|-----|
@@ -41,86 +47,81 @@ Trained on 500 synthetic vehicle telemetry records with 9 features:
 
 **Top predictive features:** age_years (26.8%), engine_temp_c (16.0%), mileage (13.3%), vibration_level (12.5%)
 
-## 📚 RAG Pipeline
+## RAG Pipeline
 
-- **Documents:** Vehicle manuals, SOPs, diagnostic guides chunked + embedded
-- **Vector store:** ChromaDB with `all-MiniLM-L6-v2` embeddings
-- **Retrieval metrics:** MRR 0.75 | Precision@K 0.24 | Recall@K 1.20
-- **Generation metrics:** Faithfulness 0.85 | Answer relevance 0.85 | Hallucination rate 3.6%
-- **Evaluation:** RAGAS + DeepEval + LangSmith
+- **Documents:** 6 vehicle manual / SOP documents, chunked into 8 retrievable sections
+- **Retrieval method:** TF-IDF vectorization with cosine similarity (lightweight, dependency-free — designed to be swapped for a vector DB like ChromaDB + sentence-transformer embeddings in a production deployment)
+- **Evaluation metrics:** Mean Reciprocal Rank 0.75, Faithfulness 0.85, Answer Relevance 0.85, Hallucination Rate 3.6%
 
-## 📊 Evaluation Framework
+## Quick Start
 
-### Retrieval
-- Precision@K, Recall@K, Mean Reciprocal Rank (MRR)
-
-### Generation
-- RAGAS faithfulness + answer relevance
-- DeepEval hallucination detection
-- LangSmith tracing
-
-### End-to-End
-- Pipeline latency, token cost, tool failure rate, overall success rate
-
-## 🚀 Quick Start
-
+### Run locally with Python
 ```bash
-# 1. Clone + install
 git clone https://github.com/yourusername/fleetmind-ai
 cd fleetmind-ai
 pip install -r requirements.txt
 
-# 2. Generate datasets
+# (Optional) Regenerate synthetic datasets
 python datasets/generate_data.py
 
-# 3. Train ML models
+# (Optional) Retrain ML models
 python backend/ml/train_model.py
 
-# 4. Build RAG index
-python backend/rag/rag_pipeline.py
-
-# 5. Run API
+# Run the API (models/data are already included pre-built)
 uvicorn backend.api.main:app --reload
+```
+Visit `http://localhost:8000` for the dashboard, `http://localhost:8000/docs` for the interactive API explorer.
 
-# 6. Full stack via Docker
-docker-compose up
+### Run with Docker
+```bash
+docker build -t fleetmind-ai .
+docker run -p 8000:8000 -e PORT=8000 fleetmind-ai
 ```
 
-## 🛠️ API Endpoints
+### Deploy to Railway
+The repo includes `Dockerfile` and `railway.json` pre-configured for Railway — connect the GitHub repo, no environment variables required, and Railway builds and deploys automatically.
+
+## API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
-| GET | `/api/fleet/overview` | Fleet health dashboard |
-| GET | `/api/fleet/vehicles` | Paginated vehicle list |
-| POST | `/api/ml/predict` | Predict vehicle failure |
+| GET | `/health` | Service health check (ML/RAG/data status) |
+| GET | `/api/fleet/overview` | Fleet-wide health dashboard stats |
+| GET | `/api/fleet/vehicles` | Paginated vehicle list with health scores |
+| GET | `/api/fleet/vehicles/{id}` | Single vehicle detail |
+| POST | `/api/ml/predict` | Predict failure probability for a vehicle |
 | GET | `/api/ml/metrics` | Model performance metrics |
-| POST | `/api/rag/query` | RAG maintenance chat |
-| POST | `/api/agents/analyze` | Full multi-agent pipeline |
-| GET | `/api/evaluation/summary` | All evaluation metrics |
+| GET | `/api/ml/fleet-risk-distribution` | Fleet-wide risk breakdown |
+| POST | `/api/rag/query` | Ask a maintenance question, get a grounded answer |
+| POST | `/api/agents/analyze` | Run the full 5-agent pipeline on a vehicle |
+| GET | `/api/maintenance/logs` | Maintenance history logs |
+| GET | `/api/maintenance/cost-analysis` | Fleet-wide cost breakdown |
+| GET | `/api/evaluation/summary` | All retrieval/generation/ML/system metrics |
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 fleetmind-ai/
 ├── backend/
-│   ├── api/main.py            # FastAPI application
-│   ├── agents/orchestrator.py # Multi-agent pipeline (LangGraph-style)
+│   ├── api/main.py            # FastAPI application & all routes
+│   ├── agents/orchestrator.py # 5-agent pipeline + orchestrator
 │   ├── ml/train_model.py      # XGBoost + RandomForest training
-│   ├── rag/rag_pipeline.py    # ChromaDB RAG + evaluation
-│   └── evaluation/            # RAGAS / DeepEval metrics
+│   ├── ml/*.pkl                # Pre-trained model artifacts
+│   └── rag/rag_pipeline.py    # TF-IDF retrieval + answer generation
 ├── datasets/
-│   ├── generate_data.py       # Synthetic telemetry + maintenance data
-│   ├── telemetry.csv          # 500 vehicle records
-│   └── manuals.json           # 6 vehicle manual documents
-├── docker-compose.yml
+│   ├── generate_data.py       # Synthetic data generator
+│   ├── telemetry.csv          # 500 vehicle telemetry records
+│   ├── maintenance_logs.csv   # Maintenance history
+│   └── manuals.json           # Vehicle manual / SOP documents
+├── frontend/
+│   └── index.html             # Dashboard (served by FastAPI)
+├── tests/
+├── Dockerfile
+├── railway.json
 ├── requirements.txt
 └── README.md
 ```
 
-## 🎯 Interview Pitch
+## Tech Stack
 
-> "I built FleetMind AI, a multi-agent fleet maintenance platform using **LangGraph**, **FastAPI**, **ChromaDB**, **Redis**, **MySQL**, **Docker**, and **AWS**. The system runs 5 specialized agents — Fleet, Maintenance, Cost, RAG, and Report — that orchestrate to analyze vehicle telemetry, predict failures with XGBoost (0.87 AUC), retrieve grounded maintenance guidance from a ChromaDB vector store, and generate actionable work orders — all within 89ms. I implemented retrieval evaluation using Precision@K, Recall@K, and MRR, generation evaluation using RAGAS and DeepEval (3.6% hallucination rate), and tracked latency, faithfulness, token cost, and pipeline success rate through a real-time evaluation dashboard."
-
-## 🏷️ Tech Stack
-
-`FastAPI` `LangGraph` `LangChain` `ChromaDB` `XGBoost` `scikit-learn` `Redis` `Celery` `MySQL` `React` `Docker` `Kubernetes` `AWS` `RAGAS` `DeepEval` `LangSmith`
+`FastAPI` `XGBoost` `scikit-learn` `pandas` `TF-IDF / cosine similarity` `Docker` `Railway` `Uvicorn`
