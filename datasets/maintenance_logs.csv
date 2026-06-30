@@ -1,0 +1,201 @@
+log_id,vehicle_id,maintenance_type,technician,date,cost_usd,duration_hours,parts_replaced,next_service_km,notes
+LOG-5000,VH-1337,Filter Change,John Hudson,2026-05-17,3560.66,1.9,No,11563,Coolant leak detected and sealed.
+LOG-5001,VH-1379,Brake Replacement,Debra Newman,2026-05-27,7822.81,4.7,Yes,10548,Found minor wear on brake pads.
+LOG-5002,VH-1206,Oil Change,Tyler Solomon,2026-03-02,4800.19,10.1,No,9563,Coolant leak detected and sealed.
+LOG-5003,VH-1387,Coolant Flush,David Stevens,2025-08-04,4789.83,11.3,No,12795,Coolant leak detected and sealed.
+LOG-5004,VH-1248,Engine Overhaul,Tony Wallace,2026-02-07,7606.1,2.2,No,6770,Routine check completed successfully.
+LOG-5005,VH-1254,Brake Replacement,Sheila Allen,2025-08-12,2080.45,11.3,Yes,6631,Routine check completed successfully.
+LOG-5006,VH-1255,Filter Change,Dr. Diana Gaines,2026-06-16,6659.47,11.7,No,14905,Engine mounts showing fatigue — monitor.
+LOG-5007,VH-1318,Engine Overhaul,Kyle Watson,2026-05-11,1306.62,9.2,No,17988,All systems nominal post-service.
+LOG-5008,VH-1338,Tire Rotation,Robert Romero,2025-10-21,1695.26,6.3,No,18262,Coolant leak detected and sealed.
+LOG-5009,VH-1487,Coolant Flush,Robert Miranda,2026-06-13,4418.3,11.9,Yes,11285,All systems nominal post-service.
+LOG-5010,VH-1192,Tire Rotation,Adam Rivera,2025-11-06,2585.02,0.9,Yes,14120,Engine mounts showing fatigue — monitor.
+LOG-5011,VH-1084,Tire Rotation,Eduardo Randall,2025-11-21,7089.13,2.0,No,12986,Routine check completed successfully.
+LOG-5012,VH-1251,Filter Change,Thomas Moreno,2025-09-19,4593.96,8.4,No,12797,Coolant leak detected and sealed.
+LOG-5013,VH-1259,Oil Change,Regina Sutton,2025-12-11,6849.38,3.5,No,15107,Engine mounts showing fatigue — monitor.
+LOG-5014,VH-1145,Battery Replacement,Kristine Ward,2026-05-29,6155.12,0.8,Yes,7100,Engine mounts showing fatigue — monitor.
+LOG-5015,VH-1379,Engine Overhaul,Cody Mcgrath,2026-06-16,2856.13,9.3,No,11235,Routine check completed successfully.
+LOG-5016,VH-1182,Tire Rotation,Christy Miranda,2026-01-01,3482.37,1.1,Yes,9056,Found minor wear on brake pads.
+LOG-5017,VH-1303,Oil Change,Laura Kennedy,2025-07-12,5219.85,1.3,No,6875,Engine mounts showing fatigue — monitor.
+LOG-5018,VH-1275,Battery Replacement,Francisco Rice,2026-06-10,1441.26,5.8,No,14306,Coolant leak detected and sealed.
+LOG-5019,VH-1136,Oil Change,Holly Hardy,2025-07-08,7221.14,5.9,Yes,10185,All systems nominal post-service.
+LOG-5020,VH-1165,Engine Overhaul,Jessica Hahn,2026-05-10,4605.79,9.8,Yes,16319,Found minor wear on brake pads.
+LOG-5021,VH-1257,Coolant Flush,Caroline Parker,2025-07-23,2754.14,4.4,No,10952,All systems nominal post-service.
+LOG-5022,VH-1325,Coolant Flush,Michael Evans,2026-05-22,1693.89,10.2,Yes,9708,Engine mounts showing fatigue — monitor.
+LOG-5023,VH-1293,Tire Rotation,Matthew Farmer,2026-03-06,475.5,7.7,Yes,16758,Coolant leak detected and sealed.
+LOG-5024,VH-1172,Battery Replacement,Valerie Norris,2026-05-26,848.4,7.0,No,11997,Found minor wear on brake pads.
+LOG-5025,VH-1039,Filter Change,Shawn Pearson,2026-01-26,2843.8,6.3,No,12092,Coolant leak detected and sealed.
+LOG-5026,VH-1212,Tire Rotation,Laura Burton,2026-02-21,2575.49,7.7,No,16002,Coolant leak detected and sealed.
+LOG-5027,VH-1009,Filter Change,Jennifer Rush,2025-07-04,1526.75,6.4,Yes,14451,All systems nominal post-service.
+LOG-5028,VH-1492,Coolant Flush,Joshua Rocha,2025-11-02,1782.33,3.6,No,14275,Routine check completed successfully.
+LOG-5029,VH-1186,Tire Rotation,Monica Hopkins,2026-04-15,4225.93,3.3,No,18830,All systems nominal post-service.
+LOG-5030,VH-1440,Coolant Flush,David Morton,2026-05-28,3341.06,7.8,No,9373,Engine mounts showing fatigue — monitor.
+LOG-5031,VH-1131,Filter Change,Hannah King,2025-08-26,5203.74,3.2,Yes,6860,Found minor wear on brake pads.
+LOG-5032,VH-1125,Coolant Flush,Roger Hendrix,2026-01-22,1616.14,5.8,No,11914,Routine check completed successfully.
+LOG-5033,VH-1139,Brake Replacement,Charles Estrada,2026-06-15,1695.73,3.5,No,15791,Coolant leak detected and sealed.
+LOG-5034,VH-1436,Oil Change,Michael Singh,2025-10-24,1490.28,9.5,Yes,19083,Routine check completed successfully.
+LOG-5035,VH-1152,Coolant Flush,Karina Miller,2026-05-28,2579.85,10.9,No,19692,Engine mounts showing fatigue — monitor.
+LOG-5036,VH-1453,Oil Change,Mary Jordan,2025-12-08,5406.21,11.3,Yes,8867,Routine check completed successfully.
+LOG-5037,VH-1256,Oil Change,Linda Rodgers,2025-10-05,4610.69,8.1,No,13133,Routine check completed successfully.
+LOG-5038,VH-1062,Coolant Flush,Christopher Hudson,2026-01-20,1980.81,4.3,No,18202,Found minor wear on brake pads.
+LOG-5039,VH-1111,Brake Replacement,Anthony Brewer,2026-05-06,7490.45,2.5,No,12200,All systems nominal post-service.
+LOG-5040,VH-1301,Oil Change,Amy Jackson,2025-10-21,2109.02,6.6,Yes,10185,Coolant leak detected and sealed.
+LOG-5041,VH-1349,Brake Replacement,Teresa Robles,2026-02-07,3447.87,10.6,Yes,10947,All systems nominal post-service.
+LOG-5042,VH-1420,Battery Replacement,Christopher Grant,2026-06-19,5753.8,7.9,Yes,18786,Routine check completed successfully.
+LOG-5043,VH-1403,Filter Change,Anthony Graham,2026-02-27,5556.39,3.4,No,10067,Engine mounts showing fatigue — monitor.
+LOG-5044,VH-1350,Oil Change,Anthony Howe,2025-09-29,7234.94,10.5,No,11364,Routine check completed successfully.
+LOG-5045,VH-1201,Battery Replacement,David Alvarez,2026-01-26,7287.33,1.5,Yes,9872,Found minor wear on brake pads.
+LOG-5046,VH-1082,Tire Rotation,Crystal Carpenter,2025-08-10,6889.39,4.1,No,17932,Routine check completed successfully.
+LOG-5047,VH-1041,Coolant Flush,Manuel White,2025-10-21,2264.89,5.9,No,18781,Engine mounts showing fatigue — monitor.
+LOG-5048,VH-1448,Coolant Flush,Mary Moreno,2026-05-09,5767.35,10.0,No,13295,Routine check completed successfully.
+LOG-5049,VH-1308,Filter Change,Kyle Cervantes,2025-09-22,2879.67,9.0,No,16390,Routine check completed successfully.
+LOG-5050,VH-1328,Filter Change,Virginia Hansen,2026-03-27,6119.61,7.7,Yes,5050,All systems nominal post-service.
+LOG-5051,VH-1156,Battery Replacement,Jason Miller,2025-09-08,1680.6,1.4,Yes,9089,Coolant leak detected and sealed.
+LOG-5052,VH-1393,Coolant Flush,Marilyn Strickland,2025-08-01,5737.16,9.3,No,17986,Engine mounts showing fatigue — monitor.
+LOG-5053,VH-1447,Filter Change,Clarence Cole,2026-04-22,3666.77,3.5,No,18099,Engine mounts showing fatigue — monitor.
+LOG-5054,VH-1212,Battery Replacement,Angela Lucas,2026-03-28,1669.44,5.0,No,18675,Coolant leak detected and sealed.
+LOG-5055,VH-1485,Oil Change,Jeffery Finley,2025-09-17,1873.45,7.9,Yes,19857,Routine check completed successfully.
+LOG-5056,VH-1101,Battery Replacement,Mary Scott,2025-07-05,7795.61,10.3,Yes,11570,Coolant leak detected and sealed.
+LOG-5057,VH-1133,Brake Replacement,Kimberly Huff,2026-05-15,3488.34,11.5,Yes,14293,Routine check completed successfully.
+LOG-5058,VH-1269,Tire Rotation,Nicole Williams,2025-11-09,211.51,10.0,No,6941,Found minor wear on brake pads.
+LOG-5059,VH-1097,Coolant Flush,Eric Gonzalez,2026-02-13,5737.15,3.8,No,11259,Found minor wear on brake pads.
+LOG-5060,VH-1105,Engine Overhaul,Brent Sherman,2026-03-11,3507.34,11.9,No,16906,Found minor wear on brake pads.
+LOG-5061,VH-1209,Coolant Flush,Joseph Kelley,2026-04-16,3404.81,0.8,No,8858,Coolant leak detected and sealed.
+LOG-5062,VH-1127,Battery Replacement,Mark Lane MD,2025-09-04,3662.72,8.4,No,6404,Routine check completed successfully.
+LOG-5063,VH-1446,Battery Replacement,Angie Davis,2025-07-10,3804.16,5.1,Yes,16687,All systems nominal post-service.
+LOG-5064,VH-1376,Engine Overhaul,Zachary Hill,2026-02-18,5696.78,1.3,Yes,5853,Engine mounts showing fatigue — monitor.
+LOG-5065,VH-1241,Battery Replacement,Kirk Gill,2025-08-23,7455.41,11.3,Yes,5087,Engine mounts showing fatigue — monitor.
+LOG-5066,VH-1195,Battery Replacement,Hector Schmitt,2025-12-09,4085.88,8.2,Yes,19618,Coolant leak detected and sealed.
+LOG-5067,VH-1091,Battery Replacement,Cheryl Washington,2026-04-04,424.89,6.3,No,19383,All systems nominal post-service.
+LOG-5068,VH-1162,Filter Change,Heather Palmer,2025-10-01,1142.16,5.5,No,6914,Engine mounts showing fatigue — monitor.
+LOG-5069,VH-1065,Tire Rotation,Noah Ayers,2026-02-06,448.88,9.1,No,9635,Engine mounts showing fatigue — monitor.
+LOG-5070,VH-1389,Battery Replacement,Adrian Simpson,2025-10-08,4942.16,4.1,Yes,10169,All systems nominal post-service.
+LOG-5071,VH-1077,Engine Overhaul,Amy Brown,2025-07-28,6133.04,7.8,No,5871,Found minor wear on brake pads.
+LOG-5072,VH-1117,Brake Replacement,Sheryl Martinez,2026-06-11,1274.1,5.9,Yes,16566,All systems nominal post-service.
+LOG-5073,VH-1458,Tire Rotation,Zachary Escobar,2026-06-09,3547.8,5.6,No,12499,All systems nominal post-service.
+LOG-5074,VH-1368,Coolant Flush,Stephanie Williams,2026-04-15,988.68,1.9,Yes,8337,Engine mounts showing fatigue — monitor.
+LOG-5075,VH-1086,Filter Change,Paul Powell MD,2025-10-12,1527.17,10.0,Yes,14560,Routine check completed successfully.
+LOG-5076,VH-1292,Brake Replacement,David Thompson,2025-11-28,4255.52,11.1,Yes,17587,All systems nominal post-service.
+LOG-5077,VH-1454,Battery Replacement,Hannah Smith,2026-06-16,5447.58,3.8,Yes,11458,Engine mounts showing fatigue — monitor.
+LOG-5078,VH-1487,Oil Change,Daniel Mitchell,2026-01-15,4763.67,2.3,Yes,12540,All systems nominal post-service.
+LOG-5079,VH-1489,Battery Replacement,Crystal Sullivan,2025-08-29,3687.04,8.1,No,5718,Coolant leak detected and sealed.
+LOG-5080,VH-1166,Filter Change,Anna Soto,2025-09-11,7612.08,2.0,Yes,18132,Engine mounts showing fatigue — monitor.
+LOG-5081,VH-1028,Filter Change,Yesenia Young,2026-05-24,2653.05,6.8,No,6516,All systems nominal post-service.
+LOG-5082,VH-1122,Coolant Flush,Randy Mann,2025-12-07,2115.79,1.5,Yes,7669,All systems nominal post-service.
+LOG-5083,VH-1145,Filter Change,Courtney Shaw,2025-07-30,6257.99,2.3,No,13042,All systems nominal post-service.
+LOG-5084,VH-1471,Battery Replacement,Michele Espinoza,2025-07-14,5913.53,7.4,No,15903,Routine check completed successfully.
+LOG-5085,VH-1262,Brake Replacement,Jacob Lang,2025-10-22,6673.22,5.6,No,12805,Engine mounts showing fatigue — monitor.
+LOG-5086,VH-1216,Oil Change,Sean Zimmerman,2025-11-25,4548.15,9.8,Yes,12112,All systems nominal post-service.
+LOG-5087,VH-1262,Battery Replacement,David Quinn,2025-11-04,834.28,8.3,Yes,13115,Coolant leak detected and sealed.
+LOG-5088,VH-1268,Oil Change,Tara Howard,2026-02-01,5073.52,5.9,Yes,19863,All systems nominal post-service.
+LOG-5089,VH-1065,Filter Change,Jessica Park,2026-01-27,2473.11,10.2,No,9841,Coolant leak detected and sealed.
+LOG-5090,VH-1039,Oil Change,Randy Mccann,2025-10-10,477.05,1.7,No,11766,Routine check completed successfully.
+LOG-5091,VH-1368,Engine Overhaul,Toni Juarez,2026-02-20,3770.79,4.6,Yes,17593,Coolant leak detected and sealed.
+LOG-5092,VH-1379,Filter Change,Nicholas Anderson,2025-11-05,228.52,2.6,Yes,18810,All systems nominal post-service.
+LOG-5093,VH-1213,Filter Change,Jennifer Bowen,2026-01-28,457.54,4.1,No,17408,All systems nominal post-service.
+LOG-5094,VH-1135,Battery Replacement,Michael Barker,2026-03-26,5028.1,2.9,Yes,17239,Coolant leak detected and sealed.
+LOG-5095,VH-1344,Oil Change,Michael Miller,2025-11-19,2148.61,6.6,Yes,11470,Routine check completed successfully.
+LOG-5096,VH-1335,Tire Rotation,Christian Sanders,2025-11-06,205.11,8.5,No,9961,Coolant leak detected and sealed.
+LOG-5097,VH-1315,Battery Replacement,Robin Palmer,2025-07-11,6523.75,8.2,No,18183,Engine mounts showing fatigue — monitor.
+LOG-5098,VH-1069,Oil Change,Brandy Hamilton,2026-03-24,792.32,1.8,Yes,16403,Found minor wear on brake pads.
+LOG-5099,VH-1107,Tire Rotation,Angela Aguilar,2025-08-01,6886.2,2.2,Yes,12139,Coolant leak detected and sealed.
+LOG-5100,VH-1154,Coolant Flush,Charles Johnson,2025-11-04,1608.22,2.2,No,5357,Routine check completed successfully.
+LOG-5101,VH-1078,Filter Change,Mrs. Teresa Stone,2025-07-05,1412.23,5.6,No,12724,Routine check completed successfully.
+LOG-5102,VH-1299,Brake Replacement,Hannah Jones,2026-03-18,6892.39,3.9,No,5834,Engine mounts showing fatigue — monitor.
+LOG-5103,VH-1322,Coolant Flush,Jessica Hancock,2025-06-29,162.21,5.5,No,18903,All systems nominal post-service.
+LOG-5104,VH-1305,Filter Change,Reginald Chang,2025-09-19,5922.92,12.0,Yes,12987,All systems nominal post-service.
+LOG-5105,VH-1302,Filter Change,Robin Elliott,2025-08-20,3940.2,11.3,No,8799,Routine check completed successfully.
+LOG-5106,VH-1216,Engine Overhaul,April Cameron,2026-01-19,4273.64,6.9,No,19628,All systems nominal post-service.
+LOG-5107,VH-1059,Tire Rotation,Erik Johnson,2025-08-15,7124.21,11.3,No,12345,All systems nominal post-service.
+LOG-5108,VH-1147,Filter Change,Dennis Fischer,2026-03-23,264.37,5.9,No,8802,Coolant leak detected and sealed.
+LOG-5109,VH-1465,Filter Change,Steven Smith,2026-01-07,1835.65,11.1,No,7148,Engine mounts showing fatigue — monitor.
+LOG-5110,VH-1199,Tire Rotation,David Morgan,2025-07-20,5811.66,8.0,No,18041,All systems nominal post-service.
+LOG-5111,VH-1432,Brake Replacement,Dr. Chris Reeves,2025-08-15,6418.06,2.9,Yes,15929,All systems nominal post-service.
+LOG-5112,VH-1102,Brake Replacement,Jasmine Coleman,2025-08-23,1119.86,6.2,No,13089,Engine mounts showing fatigue — monitor.
+LOG-5113,VH-1285,Oil Change,Elizabeth Smith,2026-06-20,1954.28,4.6,No,10849,Found minor wear on brake pads.
+LOG-5114,VH-1440,Engine Overhaul,Jessica Sanders,2026-06-13,1480.25,9.8,No,12055,Routine check completed successfully.
+LOG-5115,VH-1061,Engine Overhaul,Nicole King,2026-03-07,4978.75,6.1,No,17859,Engine mounts showing fatigue — monitor.
+LOG-5116,VH-1394,Engine Overhaul,Jennifer Fitzpatrick,2026-02-13,6178.05,10.8,Yes,16573,Routine check completed successfully.
+LOG-5117,VH-1224,Coolant Flush,Karen Pennington,2025-11-07,7420.39,11.6,Yes,6734,Coolant leak detected and sealed.
+LOG-5118,VH-1439,Oil Change,Anthony Reyes,2025-09-15,4916.28,1.0,Yes,7736,Routine check completed successfully.
+LOG-5119,VH-1466,Battery Replacement,Vicki Ray,2026-04-10,6979.87,8.9,No,17484,Coolant leak detected and sealed.
+LOG-5120,VH-1445,Oil Change,Daniel Smith,2026-04-12,4037.29,7.9,No,18421,Found minor wear on brake pads.
+LOG-5121,VH-1103,Tire Rotation,Ariel Ochoa,2025-11-29,1071.57,9.3,Yes,9019,All systems nominal post-service.
+LOG-5122,VH-1258,Brake Replacement,Ashley Schmidt,2026-05-17,2796.43,3.6,No,10908,Found minor wear on brake pads.
+LOG-5123,VH-1385,Engine Overhaul,Steven Wilson,2025-11-26,1297.73,9.6,Yes,18136,All systems nominal post-service.
+LOG-5124,VH-1209,Tire Rotation,Anthony Kelly,2025-10-08,3365.93,9.6,No,5487,All systems nominal post-service.
+LOG-5125,VH-1005,Filter Change,Linda Henderson,2025-10-08,1250.12,11.4,Yes,10542,Engine mounts showing fatigue — monitor.
+LOG-5126,VH-1395,Brake Replacement,Kevin Whitehead,2025-11-19,3273.04,1.2,Yes,15816,Found minor wear on brake pads.
+LOG-5127,VH-1029,Filter Change,Sara Ewing,2025-06-29,7229.84,9.7,No,11869,All systems nominal post-service.
+LOG-5128,VH-1358,Engine Overhaul,Kristin Blake,2026-01-25,7097.68,8.8,No,19896,Engine mounts showing fatigue — monitor.
+LOG-5129,VH-1143,Engine Overhaul,Keith Yates,2025-08-21,162.43,11.1,No,12310,Found minor wear on brake pads.
+LOG-5130,VH-1319,Coolant Flush,Brianna Harrison,2025-08-17,7111.88,8.0,No,19543,All systems nominal post-service.
+LOG-5131,VH-1451,Battery Replacement,Krista Bennett,2026-05-17,6225.66,0.9,No,11389,Found minor wear on brake pads.
+LOG-5132,VH-1276,Battery Replacement,Daniel Cox,2026-03-12,4211.71,1.6,No,13541,Engine mounts showing fatigue — monitor.
+LOG-5133,VH-1081,Oil Change,Phillip Cain,2026-06-15,6080.67,10.7,No,8954,Engine mounts showing fatigue — monitor.
+LOG-5134,VH-1258,Oil Change,John Davis,2026-05-30,5839.42,10.2,No,15272,Coolant leak detected and sealed.
+LOG-5135,VH-1024,Coolant Flush,Anne Harris,2025-07-31,2900.34,11.3,No,9881,Coolant leak detected and sealed.
+LOG-5136,VH-1232,Battery Replacement,Timothy Sherman,2026-03-01,5921.18,9.8,Yes,10739,Engine mounts showing fatigue — monitor.
+LOG-5137,VH-1401,Coolant Flush,Olivia Deleon,2025-09-09,2347.83,8.2,No,13514,Found minor wear on brake pads.
+LOG-5138,VH-1264,Engine Overhaul,Kristin Grant,2026-03-23,931.29,10.0,No,12443,Routine check completed successfully.
+LOG-5139,VH-1217,Coolant Flush,Shawna Copeland,2025-12-01,1257.77,1.4,Yes,11961,Found minor wear on brake pads.
+LOG-5140,VH-1228,Oil Change,Rebekah Anderson,2025-12-22,3862.4,8.3,No,14637,Coolant leak detected and sealed.
+LOG-5141,VH-1202,Coolant Flush,Tracy Chavez,2026-02-14,4199.67,7.2,No,12210,All systems nominal post-service.
+LOG-5142,VH-1213,Coolant Flush,Margaret Hernandez,2026-04-07,5880.56,2.2,Yes,12942,All systems nominal post-service.
+LOG-5143,VH-1360,Engine Overhaul,Teresa Jones,2025-10-02,1122.14,1.9,Yes,12461,All systems nominal post-service.
+LOG-5144,VH-1080,Engine Overhaul,Pamela Marquez,2025-12-22,357.6,11.1,Yes,14856,All systems nominal post-service.
+LOG-5145,VH-1189,Engine Overhaul,Marissa King,2026-02-01,971.66,1.0,Yes,6929,Engine mounts showing fatigue — monitor.
+LOG-5146,VH-1191,Battery Replacement,Allen Nash,2026-01-30,2508.9,6.1,Yes,7328,Coolant leak detected and sealed.
+LOG-5147,VH-1479,Battery Replacement,Scott Crawford,2026-02-04,3431.88,3.0,No,5034,Routine check completed successfully.
+LOG-5148,VH-1034,Coolant Flush,Andrew Rivera,2026-06-07,4425.54,5.3,No,14269,All systems nominal post-service.
+LOG-5149,VH-1400,Tire Rotation,Angela Lloyd,2025-10-29,7212.27,10.1,Yes,17483,Found minor wear on brake pads.
+LOG-5150,VH-1235,Coolant Flush,Sarah Martinez,2025-11-11,4087.63,8.2,Yes,19194,Engine mounts showing fatigue — monitor.
+LOG-5151,VH-1319,Filter Change,Rebecca Burns,2025-08-14,805.59,5.2,Yes,19749,All systems nominal post-service.
+LOG-5152,VH-1023,Filter Change,Rachel Campbell,2025-11-15,2778.08,9.0,Yes,19187,Found minor wear on brake pads.
+LOG-5153,VH-1292,Filter Change,Ricky Patrick,2025-07-02,5686.95,4.1,Yes,15549,Coolant leak detected and sealed.
+LOG-5154,VH-1489,Engine Overhaul,Douglas Larson,2025-09-25,772.7,7.1,Yes,14342,Coolant leak detected and sealed.
+LOG-5155,VH-1243,Engine Overhaul,Christopher Powell,2026-06-20,1596.23,1.9,Yes,5310,Engine mounts showing fatigue — monitor.
+LOG-5156,VH-1125,Coolant Flush,Jennifer Gregory,2025-07-03,6315.38,10.1,No,6386,Coolant leak detected and sealed.
+LOG-5157,VH-1205,Engine Overhaul,Jason Terry,2026-06-06,4894.15,6.2,Yes,10569,All systems nominal post-service.
+LOG-5158,VH-1012,Coolant Flush,Misty Hammond,2025-10-02,1526.01,4.1,No,6491,Routine check completed successfully.
+LOG-5159,VH-1277,Brake Replacement,Erin Cohen,2026-02-03,7840.31,2.2,No,17587,Routine check completed successfully.
+LOG-5160,VH-1487,Tire Rotation,Timothy Erickson,2025-07-17,1318.4,2.4,No,7973,Routine check completed successfully.
+LOG-5161,VH-1152,Tire Rotation,Tammy Johnston,2026-05-10,5735.07,4.2,No,19631,Engine mounts showing fatigue — monitor.
+LOG-5162,VH-1482,Coolant Flush,Heather Murphy,2026-04-29,2137.68,1.1,Yes,17322,Coolant leak detected and sealed.
+LOG-5163,VH-1252,Engine Overhaul,Matthew Graham,2025-10-14,4729.63,4.9,Yes,9412,Routine check completed successfully.
+LOG-5164,VH-1283,Tire Rotation,Lindsey Hernandez,2026-05-27,2614.86,6.1,No,15379,Found minor wear on brake pads.
+LOG-5165,VH-1009,Battery Replacement,Mr. Frank Thomas,2025-09-19,7318.51,11.6,Yes,9035,Coolant leak detected and sealed.
+LOG-5166,VH-1064,Battery Replacement,Brian Walker,2025-09-12,5247.25,5.2,Yes,18865,Coolant leak detected and sealed.
+LOG-5167,VH-1495,Brake Replacement,Dale Hill,2025-12-20,1707.31,6.7,Yes,17812,Found minor wear on brake pads.
+LOG-5168,VH-1216,Engine Overhaul,Jonathan Kerr,2025-11-10,4346.53,1.0,No,18588,Coolant leak detected and sealed.
+LOG-5169,VH-1497,Brake Replacement,Melissa Martinez,2026-06-29,2385.07,1.2,No,9477,Coolant leak detected and sealed.
+LOG-5170,VH-1348,Tire Rotation,Melissa Fowler PhD,2026-01-01,2082.02,10.2,Yes,14587,Coolant leak detected and sealed.
+LOG-5171,VH-1082,Filter Change,Christina Klein,2025-09-29,2322.36,7.0,No,6469,All systems nominal post-service.
+LOG-5172,VH-1425,Brake Replacement,Michelle Norris,2025-09-18,5617.59,12.0,No,8454,Coolant leak detected and sealed.
+LOG-5173,VH-1410,Battery Replacement,Jason Lee,2025-07-15,4088.08,11.4,No,17332,All systems nominal post-service.
+LOG-5174,VH-1339,Battery Replacement,Michael Morgan,2026-01-06,2256.8,2.9,No,5260,Found minor wear on brake pads.
+LOG-5175,VH-1001,Engine Overhaul,Erika Fischer,2025-10-29,5206.9,0.5,Yes,16021,Found minor wear on brake pads.
+LOG-5176,VH-1458,Filter Change,Tyler Eaton,2025-07-04,3363.99,6.1,No,13816,Routine check completed successfully.
+LOG-5177,VH-1332,Filter Change,Jessica Mitchell,2026-05-21,6319.71,6.7,No,16014,Routine check completed successfully.
+LOG-5178,VH-1416,Tire Rotation,James Nguyen,2025-08-26,2888.66,4.6,Yes,18748,Routine check completed successfully.
+LOG-5179,VH-1189,Brake Replacement,Jacob Perez,2025-11-14,1085.63,0.6,Yes,17425,Engine mounts showing fatigue — monitor.
+LOG-5180,VH-1363,Battery Replacement,Joyce White,2026-03-23,5476.38,1.5,No,18245,Found minor wear on brake pads.
+LOG-5181,VH-1252,Battery Replacement,Laura Villa,2026-06-11,1950.64,3.7,Yes,5116,Found minor wear on brake pads.
+LOG-5182,VH-1326,Tire Rotation,Jennifer Wiley,2026-05-04,7875.68,10.5,No,7793,Coolant leak detected and sealed.
+LOG-5183,VH-1378,Engine Overhaul,Bridget Welch,2025-07-20,1630.79,8.3,Yes,6070,Coolant leak detected and sealed.
+LOG-5184,VH-1033,Brake Replacement,Jared White,2026-02-17,1113.15,11.2,Yes,19434,Coolant leak detected and sealed.
+LOG-5185,VH-1140,Brake Replacement,Timothy Ellis,2025-07-17,5858.3,0.8,No,16152,Coolant leak detected and sealed.
+LOG-5186,VH-1001,Tire Rotation,Holly Salinas,2025-08-05,7076.51,8.2,Yes,18989,Engine mounts showing fatigue — monitor.
+LOG-5187,VH-1208,Battery Replacement,Jason Cowan,2026-04-28,3517.13,8.3,No,13119,Engine mounts showing fatigue — monitor.
+LOG-5188,VH-1022,Filter Change,Collin Tyler,2026-03-07,4186.33,1.0,No,13723,All systems nominal post-service.
+LOG-5189,VH-1200,Brake Replacement,Billy Olson,2026-01-09,2598.31,1.4,Yes,17082,Found minor wear on brake pads.
+LOG-5190,VH-1216,Oil Change,Bobby Walker,2026-02-22,7826.96,2.8,No,10092,Routine check completed successfully.
+LOG-5191,VH-1049,Oil Change,Mark Terrell,2025-10-27,5045.36,5.5,Yes,14708,Engine mounts showing fatigue — monitor.
+LOG-5192,VH-1126,Oil Change,Anita Walker,2025-10-30,6740.01,3.2,No,18639,Routine check completed successfully.
+LOG-5193,VH-1266,Coolant Flush,Stephanie Mccarthy,2026-02-28,6590.91,11.4,No,17518,Routine check completed successfully.
+LOG-5194,VH-1296,Oil Change,Dustin Bush,2026-05-17,5040.26,11.7,Yes,11183,Engine mounts showing fatigue — monitor.
+LOG-5195,VH-1355,Oil Change,Paul Munoz,2026-04-25,7131.66,1.2,No,5897,Engine mounts showing fatigue — monitor.
+LOG-5196,VH-1221,Oil Change,Barbara Robertson,2026-05-08,4924.84,8.3,Yes,9831,All systems nominal post-service.
+LOG-5197,VH-1316,Coolant Flush,Jeff Price,2025-12-01,3273.3,3.2,Yes,12428,All systems nominal post-service.
+LOG-5198,VH-1219,Engine Overhaul,Damon Hicks,2025-08-16,3767.25,1.7,Yes,12439,Coolant leak detected and sealed.
+LOG-5199,VH-1098,Oil Change,Dennis Guerrero,2026-05-08,2692.73,0.6,Yes,14713,Found minor wear on brake pads.

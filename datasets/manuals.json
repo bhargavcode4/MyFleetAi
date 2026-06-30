@@ -1,0 +1,38 @@
+[
+  {
+    "doc_id": "MAN-001",
+    "title": "Ford Transit Engine Maintenance",
+    "content": "The Ford Transit engine requires oil changes every 10,000 km or 6 months. Use 5W-30 synthetic oil. Check coolant levels monthly. Engine temperature should not exceed 105\u00b0C under normal operating conditions. If the check engine light activates, perform an OBD-II scan immediately.",
+    "category": "engine"
+  },
+  {
+    "doc_id": "MAN-002",
+    "title": "Battery Health Guidelines",
+    "content": "Battery health below 40% indicates imminent replacement risk. Test battery voltage monthly \u2014 healthy range is 12.4V to 12.7V at rest. Batteries in fleet vehicles typically last 3-5 years. High temperature environments accelerate degradation. Always test alternator output when replacing battery.",
+    "category": "electrical"
+  },
+  {
+    "doc_id": "MAN-003",
+    "title": "Brake System Inspection SOP",
+    "content": "Inspect brake pads every 20,000 km. Replace when pad thickness is below 3mm. Check brake fluid level in the reservoir \u2014 it should be between MIN and MAX. Brake fluid should be flushed every 2 years. Vibration during braking indicates warped rotors requiring immediate attention.",
+    "category": "brakes"
+  },
+  {
+    "doc_id": "MAN-004",
+    "title": "Tire Pressure and Rotation",
+    "content": "Maintain tire pressure between 32-36 PSI for vans and 80-100 PSI for heavy trucks. Rotate tires every 10,000 km. Uneven wear indicates wheel alignment issues. Replace tires when tread depth drops below 1.6mm. Cold weather reduces tire pressure by approximately 1 PSI per 10\u00b0F temperature drop.",
+    "category": "tires"
+  },
+  {
+    "doc_id": "MAN-005",
+    "title": "Predictive Failure Diagnostic Guide",
+    "content": "High vibration (>4.0 g) combined with elevated temperature (>115\u00b0C) is a strong indicator of bearing failure. Sudden RPM fluctuations above 20% variance suggest fuel injection issues. Oil pressure below 25 PSI at idle indicates oil pump failure risk. Battery voltage drop of more than 0.5V under load signals charging system fault.",
+    "category": "diagnostics"
+  },
+  {
+    "doc_id": "MAN-006",
+    "title": "Fleet Cost Management Best Practices",
+    "content": "Preventive maintenance reduces total fleet cost by 25-40% compared to reactive repairs. Track Total Cost of Ownership (TCO) per vehicle. Schedule maintenance during low-utilization periods to minimize downtime. Group maintenance tasks by location to reduce technician travel costs. Analyze cost per mile metric monthly for budget forecasting.",
+    "category": "cost"
+  }
+]

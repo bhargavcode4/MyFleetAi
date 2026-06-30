@@ -1,0 +1,9 @@
+{
+  "precision_at_k": 0.24,
+  "recall_at_k": 1.2,
+  "mean_reciprocal_rank": 0.75,
+  "num_queries": 5,
+  "faithfulness_score": 0.8528,
+  "answer_relevance": 0.8504,
+  "hallucination_rate": 0.0363
+}
